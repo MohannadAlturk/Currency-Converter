@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Remove tap highlight on mobile for a native-app feel */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Smooth number transitions in result display */
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
